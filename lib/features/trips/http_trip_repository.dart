@@ -1,15 +1,21 @@
 import '../../core/api/api_client.dart';
 import '../../core/api/json_fields.dart';
+import '../../core/api/api_exception.dart';
 import 'trip.dart';
 import 'trip_repository.dart';
 
 class HttpTripRepository implements TripRepository {
   HttpTripRepository(this.api);
   final ApiClient api;
-  Trip _trip(dynamic raw) => Trip.fromJson(object(raw, 'trips'));
+  Trip _trip(dynamic raw) {
+    final trip = Trip.fromJson(object(raw, 'trips'));
+    if (trip.id == null) throw const BadResponseException('trips.id');
+    return trip;
+  }
+
   @override
   Future<List<Trip>> getAll() async =>
-      rows(await api.request('GET', '/trips'), 'trips', Trip.fromJson);
+      rows(await api.request('GET', '/trips'), 'trips', _trip);
   @override
   Future<Trip> getById(String id) async =>
       _trip(await api.request('GET', '/trips/$id'));

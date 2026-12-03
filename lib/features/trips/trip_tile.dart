@@ -16,7 +16,7 @@ class TripTile extends StatelessWidget {
     child: ListTile(
       title: Text(trip.country),
       subtitle: Text(
-        '${trip.status} · ${trip.dateLabel}\n${trip.days} days · USD ${trip.budget.toStringAsFixed(2)}',
+        '${trip.status} · ${trip.dateLabel} – ${Trip.isoDay(trip.lastDay)}\n${trip.days} days · USD ${trip.budget.toStringAsFixed(2)}',
       ),
       isThreeLine: true,
       onTap: edit,

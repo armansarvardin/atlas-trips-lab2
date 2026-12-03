@@ -29,7 +29,7 @@ class Trip {
       throw const BadResponseException('trips.date');
     }
     final id = j['id'];
-    if (id is! String && id is! num) {
+    if (id != null && id is! String && id is! num) {
       throw const BadResponseException('trips.id');
     }
     final status = field<String>(j, 'status', 'trips');
@@ -37,7 +37,7 @@ class Trip {
       throw const BadResponseException('trips.status');
     }
     return Trip(
-      id: id.toString(),
+      id: id?.toString(),
       countryCode: field<String>(j, 'countryCode', 'trips'),
       country: field<String>(j, 'country', 'trips'),
       date: date,

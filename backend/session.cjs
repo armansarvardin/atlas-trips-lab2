@@ -20,8 +20,9 @@ module.exports = function sessionRoutes(app, router) {
   app.use((req,res,next) => {
     const match = /^\/trips(?:\/([a-zA-Z0-9_-]+))?\/?$/.exec(req.path);
     if (!match) return res.sendStatus(404);
-    const user = sessions[(req.get('authorization') || '').replace(/^Bearer /,'')];
-    if (!user) return res.sendStatus(401);
+    const token = /^Bearer ([a-f0-9]{64})$/.exec(req.get('authorization') || '')?.[1];
+    if (!token || !Object.hasOwn(sessions, token)) return res.sendStatus(401);
+    const user = sessions[token];
     const id = match[1];
     if (id) {
       const trip = router.db.get('trips').find(row => String(row.id) === id).value();
