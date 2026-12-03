@@ -1,0 +1,12 @@
+analyzer:
+  exclude:
+    - backend/**
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+include: package:flutter_lints/flutter.yaml
+linter:
+  rules:
+    unawaited_futures: true
+    avoid_print: true
