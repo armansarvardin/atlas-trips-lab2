@@ -1,0 +1,16 @@
+{
+  "request": "PUT trips/1",
+  "status": 200,
+  "time_ms": 3,
+  "body": {
+    "countryCode": "KAZ",
+    "country": "Kazakhstan",
+    "date": "2027-02-10",
+    "days": 4,
+    "budget": 450,
+    "status": "Planned",
+    "notes": "Weekend in Almaty",
+    "owner": "postman@example.org",
+    "id": 1
+  }
+}

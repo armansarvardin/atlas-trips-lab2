@@ -1,0 +1,229 @@
+{
+  "info": {
+    "name": "Atlas · Lab 2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "backend",
+      "value": "http://127.0.0.1:3182"
+    }
+  ],
+  "item": [
+    {
+      "name": "Catalogue · Kazakhstan",
+      "request": {
+        "method": "GET",
+        "url": "https://countries.dev/name/kazakhstan",
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Nested currency',()=>pm.expect(pm.response.json()[0].currencies[0].code).to.eql('KZT'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Session",
+      "request": {
+        "method": "POST",
+        "url": "{{backend}}/session",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\": \"postman@example.org\", \"password\": \"demo-only\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.collectionVariables.set('session',pm.response.json().token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Collection · create",
+      "request": {
+        "method": "POST",
+        "url": "{{backend}}/trips",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{session}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"countryCode\": \"KAZ\", \"country\": \"Kazakhstan\", \"date\": \"2027-02-10\", \"days\": 3, \"budget\": 450, \"status\": \"Planned\", \"notes\": \"Weekend in Almaty\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 201', () => pm.response.to.have.status(201));",
+              "pm.collectionVariables.set('id',pm.response.json().id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Collection · read one",
+      "request": {
+        "method": "GET",
+        "url": "{{backend}}/trips/{{id}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{session}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Collection · update",
+      "request": {
+        "method": "PUT",
+        "url": "{{backend}}/trips/{{id}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{session}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"countryCode\": \"KAZ\", \"country\": \"Kazakhstan\", \"date\": \"2027-02-10\", \"days\": 4, \"budget\": 450, \"status\": \"Planned\", \"notes\": \"Weekend in Almaty\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Server stored four days',()=>pm.expect(pm.response.json().days).to.eql(4));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Collection · list",
+      "request": {
+        "method": "GET",
+        "url": "{{backend}}/trips",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{session}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Collection · delete",
+      "request": {
+        "method": "DELETE",
+        "url": "{{backend}}/trips/{{id}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{session}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Collection · absent",
+      "request": {
+        "method": "GET",
+        "url": "{{backend}}/trips/{{id}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{session}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              ""
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

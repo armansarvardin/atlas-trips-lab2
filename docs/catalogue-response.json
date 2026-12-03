@@ -1,0 +1,73 @@
+{
+  "request": "GET name/kazakhstan",
+  "status": 200,
+  "time_ms": 337,
+  "body": [
+    {
+      "area": 2724900,
+      "cioc": "KAZ",
+      "flag": "🇰🇿",
+      "gini": 27.8,
+      "name": "Kazakhstan",
+      "flags": {
+        "png": "https://flagcdn.com/w320/kz.png",
+        "svg": "https://flagcdn.com/kz.svg"
+      },
+      "latlng": [
+        48,
+        68
+      ],
+      "region": "Asia",
+      "borders": [
+        "CHN",
+        "KGZ",
+        "RUS",
+        "TKM",
+        "UZB"
+      ],
+      "capital": "Nur-Sultan",
+      "demonym": "Kazakhstani",
+      "languages": [
+        {
+          "name": "Kazakh",
+          "iso639_1": "kk",
+          "iso639_2": "kaz",
+          "nativeName": "қазақ тілі"
+        },
+        {
+          "name": "Russian",
+          "iso639_1": "ru",
+          "iso639_2": "rus",
+          "nativeName": "Русский"
+        }
+      ],
+      "subregion": "Central Asia",
+      "timezones": [
+        "UTC+05:00",
+        "UTC+06:00"
+      ],
+      "alpha2Code": "KZ",
+      "alpha3Code": "KAZ",
+      "currencies": [
+        {
+          "code": "KZT",
+          "name": "Kazakhstani tenge",
+          "symbol": "₸"
+        }
+      ],
+      "nativeName": "Қазақстан",
+      "population": 18754440,
+      "independent": true,
+      "numericCode": "398",
+      "callingCodes": [
+        "76",
+        "77"
+      ],
+      "topLevelDomain": [
+        ".kz",
+        ".қаз"
+      ],
+      "populationDensity": 6.88
+    }
+  ]
+}

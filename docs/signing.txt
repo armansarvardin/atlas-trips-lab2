@@ -1,0 +1,87 @@
+Owner: CN=Atlas Trips Lab, O=Mobile Development
+Issuer: CN=Atlas Trips Lab, O=Mobile Development
+Serial number: 59b8d061ac83d8a0
+Valid from: Thu Dec 03 09:24:51 GMT+05:00 2026 until: Mon Apr 20 09:24:51 GMT+05:00 2054
+Certificate fingerprints:
+	 SHA1: 18:37:EB:7F:CB:4E:8F:7A:54:3B:41:D7:5D:FA:C4:AC:89:7E:58:59
+	 SHA256: FD:59:A6:10:33:F6:F9:69:A8:04:3F:C8:78:BF:A1:F0:68:19:EB:85:D9:65:88:0C:36:ED:5E:B0:C8:8A:30:2E
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 3072-bit RSA key
+Version: 3
+
+Extensions: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: 3A F5 1C CE 92 21 A8 15   2E 9E 6B 74 3C 4E 60 9F  :....!....kt<N`.
+0010: 3E EB 5F E4                                        >._.
+]
+]
+
+
+releases/1.0.0+1/app-arm64-v8a-release.apk
+package: name='kz.armansarvardin.atlas' versionCode='1' versionName='1.0.0' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+APK file SHA-256: 065e8c2bee2d47e23cdf51808133dec96efe914dc96e7fe01a0c1bffecc4bc75
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v3.2 scheme (APK Signature Scheme v3.2): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+V2 Signer: certificate DN: CN=Atlas Trips Lab, O=Mobile Development
+V2 Signer: certificate SHA-256 digest: fd59a61033f6f969a8043fc878bfa1f06819eb85d965880c36ed5eb0c88a302e
+V2 Signer: certificate SHA-1 digest: 1837eb7fcb4e8f7a543b41d75dfac4ac897e5859
+V2 Signer: certificate MD5 digest: 66195972f2922a98967fde020d7250a0
+V2 Signer: key algorithm: RSA
+V2 Signer: key size (bits): 3072
+V2 Signer: public key SHA-256 digest: 355d1ca618fe074722267d8502e170c8c316f32820c0d9a729001e4e3e4af350
+V2 Signer: public key SHA-1 digest: 726d3b7b10e1e6986d1a1254592508a536238f7e
+V2 Signer: public key MD5 digest: 03d11127b45e6729b84f0f0f70974536
+
+releases/1.0.1+2/app-arm64-v8a-release.apk
+package: name='kz.armansarvardin.atlas' versionCode='2' versionName='1.0.1' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+APK file SHA-256: e71241c232cf4a8c20c6387dd8b0befa1d8f0ec1c9849b6ed30fedd268a26c63
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v3.2 scheme (APK Signature Scheme v3.2): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+V2 Signer: certificate DN: CN=Atlas Trips Lab, O=Mobile Development
+V2 Signer: certificate SHA-256 digest: fd59a61033f6f969a8043fc878bfa1f06819eb85d965880c36ed5eb0c88a302e
+V2 Signer: certificate SHA-1 digest: 1837eb7fcb4e8f7a543b41d75dfac4ac897e5859
+V2 Signer: certificate MD5 digest: 66195972f2922a98967fde020d7250a0
+V2 Signer: key algorithm: RSA
+V2 Signer: key size (bits): 3072
+V2 Signer: public key SHA-256 digest: 355d1ca618fe074722267d8502e170c8c316f32820c0d9a729001e4e3e4af350
+V2 Signer: public key SHA-1 digest: 726d3b7b10e1e6986d1a1254592508a536238f7e
+V2 Signer: public key MD5 digest: 03d11127b45e6729b84f0f0f70974536
+
+releases/1.0.1+2/atlas-trips-offline-arm64.apk
+package: name='kz.armansarvardin.atlas' versionCode='2' versionName='1.0.1' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+APK file SHA-256: 131df221267956b7a0a2ed5bfccd550e48fb733fcab72ae0f97017802c0b7010
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v3.2 scheme (APK Signature Scheme v3.2): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+V2 Signer: certificate DN: CN=Atlas Trips Lab, O=Mobile Development
+V2 Signer: certificate SHA-256 digest: fd59a61033f6f969a8043fc878bfa1f06819eb85d965880c36ed5eb0c88a302e
+V2 Signer: certificate SHA-1 digest: 1837eb7fcb4e8f7a543b41d75dfac4ac897e5859
+V2 Signer: certificate MD5 digest: 66195972f2922a98967fde020d7250a0
+V2 Signer: key algorithm: RSA
+V2 Signer: key size (bits): 3072
+V2 Signer: public key SHA-256 digest: 355d1ca618fe074722267d8502e170c8c316f32820c0d9a729001e4e3e4af350
+V2 Signer: public key SHA-1 digest: 726d3b7b10e1e6986d1a1254592508a536238f7e
+V2 Signer: public key MD5 digest: 03d11127b45e6729b84f0f0f70974536

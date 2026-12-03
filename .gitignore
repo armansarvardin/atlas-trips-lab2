@@ -56,3 +56,7 @@ app.*.map.json
 backend/node_modules/
 backend/db.json
 backend/.tls/
+backend/.sessions.json*
+
+# The supplied course handout stays in the local submission folder.
+/docs/assignment.docx
