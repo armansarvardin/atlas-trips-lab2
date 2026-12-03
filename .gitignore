@@ -56,3 +56,4 @@ app.*.map.json
 backend/node_modules/
 backend/db.json
 backend/.tls/
+backend/.sessions.json*
